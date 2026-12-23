@@ -170,6 +170,10 @@
   details p { color: var(--sub); margin: 10px 0 0; font-size: 15px; }
   code { font-size: 13px; background: var(--soft); padding: 2px 6px; border-radius: 5px; word-break: break-all; }
 
+  /* 画面の写真 */
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px; margin-bottom: 28px; }
+  .shots img { width: 100%; height: auto; display: block; border-radius: 14px; box-shadow: 0 10px 28px rgba(40, 50, 70, .14); }
+
   footer { text-align: center; color: var(--faint); font-size: 13px; padding: 40px 24px 60px; }
   .hero .mark { display: block; width: 96px; height: auto; margin: 26px auto 0; opacity: .9; }
 
@@ -216,6 +220,10 @@
   <!-- できること -->
   <section>
     <h2>できること</h2>
+    <div class="shots">
+      <img src="night.jpg" alt="夜の画面。紺の星座早見盤と、オリオン座のおはなし" width="660" height="880">
+      <img src="day.jpg" alt="昼の画面。白い紙の星座早見盤と、この空の見どころ" width="660" height="880">
+    </div>
     <div class="features">
       <div class="feature"><div class="mark">◎</div><h3>回す星座早見盤</h3><p>星の面を回すと時刻、ふちの輪を回すと日付が変わります。地平線には、雪の町がぐるりと並びます。</p></div>
       <div class="feature"><div class="mark">★</div><h3>約5,000個の星</h3><p>6等星までの星と、88の星座。うっすらとした天の川と、すばるやオリオン大星雲など21の星雲・星団・銀河も。</p></div>
